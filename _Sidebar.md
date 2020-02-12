@@ -10,7 +10,7 @@
 
 [Order]()
 
-[Pay]()
+[Pay](https://github.com/AnnaWalkerSMBC/Design-Pattern-Library/wiki/Pay)
 
 [Report]()
 
